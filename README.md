@@ -580,6 +580,8 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://mytoolsbench.com/](https://mytoolsbench.com/):ToolBench is a free set of browser-based image tools — converter, compressor, resizer, cropper and watermark tool. Everything runs client-side via the Canvas API, so files are never uploaded to a server. No sign-up, no file size limits.
 
 
+* [https://tokenfind.cn](https://tokenfind.cn/) : Compare AI API free quotas and prices across providers; prices per official sites, no top-up resale.
+
 ## U :
 * [https://unsplash.com](https://unsplash.com/) : Discover the latest free high resolution photos. :camera:
 * [https://www.upwork.com](https://www.upwork.com/) : Hire freelancers and get freelancers jobs online. :free:
@@ -597,6 +599,8 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://www.virustotal.com](https://www.virustotal.com/) : Analyze suspicious files and URLs to detect types of malware, automatically share them with the security community. 🕵🏼
 * [https://www.visualcv.com](https://www.visualcv.com/) : The #1 resume & CV builder, trusted by 3 million people to land their dream job.
 * [https://vintagephotoprompt.com](https://vintagephotoprompt.com/) : Free gallery of 1980s-style AI photo prompts with example images. Copy one into ChatGPT or Gemini to turn your photo into a retro yearbook, prom or mall portrait. No signup. :camera:
+
+* [https://vidtidy.cn](https://vidtidy.cn/tools/subtitle-remover) : AI video cleanup for your own/authorized media — remove burned-in subtitles/watermarks, enhance quality and 11 more tools (14 total). 50 free credits on signup.
 
 ## W :
 * [http://weavesilk.com](http://weavesilk.com/) : Totally mind blowing. Create dreamy works of art with your mouse. Have fun! :curly_loop:
